@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+   <head>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <title>Form a band</title>
+
+      <!-- Google Fonts -->
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;600&display=swap" rel="stylesheet">
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0,0" />
+      <!--linking external CSS file -->
+      <link rel="stylesheet" href="css/band_styles.css">
+   </head>
+
+   <body>
+    <header>
+      <h1><a href="index.html">THE MUZIKA</a></h1>
+
+      <div class="search-container">
+         <div class="searchitem">
+            <span class="material-symbols-rounded">search</span>
+         </div>
+         <input type="text" placeholder="Search" name="search">
+      </div>
+
+      <nav>
+         <ul>
+         <li><a href="index.html">Home</a></li>
+         <li><a href="share.html">SharingMusic</a></li>
+         <li><a href="#">Update</a></li>
+         <li><a href="login.html">Log in</a></li>
+         </ul>
+      </nav>
+    </header>
+
+    <main>
+      <div class="user-profile">
+         <div class="profile-top">
+            <img id="image" src="https://randomuser.me/api/portraits/thumb/women/2.jpg" alt="profile-picture">
+
+            <div class="profile-info">
+               <span id="name">Name</span>
+               <span>|</span>
+               <span id="gender">Gender</span>
+            </div>
+         </div>
+
+         <div class="profile-bottom">
+            <div class="profile-info">
+               <span class="material-symbols-rounded">
+                  mail
+                  </span>
+               <span id="email">Email</span>
+            </div>
+
+            <div class="profile-info">
+               <span class="material-symbols-rounded">
+                  call
+                  </span>
+               <span id="phone">Phone</span>
+            </div>
+
+            <div class="profile-info">
+               <span class="material-symbols-rounded">
+                  location_on
+                  </span>
+               <span id="location">Country</span>
+            </div>
+
+            <button class="next-button" onclick="getRandomUser()">Next</button>
+         </div>
+      </div>
+
+      <div class="user-description">
+         <div class="self">
+            <div class="top">
+               <h2>About me</h2>
+               <button class="update-button" onclick="location.href='#';">Update</button>
+            </div>
+
+            <p>I'm a passionate music creator and currently a student. Music has always been a significant part of my life, and I've been self-learning music composition since high school, continuously striving to improve my musical skills.</p>
+            <p>I'm hoping to find a group of like-minded musicians who share the same passion and are eager to explore and create a new musical world together.</p>
+         </div>
+
+         <div class="position">
+            <h3><span>Music style: </span>Jazz, Rock, Electronic</h3>
+            <h3><span>Proficient instruments: </span>Guitar, Bass Guitar, Synthesizer</h3>
+            <h3><span>Position sought: </span>Guitarist</h3>
+            <h3><span>Band style: </span>Rock, Electronic, Experimental</h3>
+         </div>
+
+         <div class="audiosample">
+            <h2>Audio sample</h2>
+            <div class="row1">
+               <div><a href="#">A guitar riff</a></div>
+               <div>Instrument elements</div>
+            </div>
+            <div class="row2">
+               <div><a href="#">Jazz Blues Guitar Improvisation</a></div>
+               <div>Instrument elements</div>
+            </div>
+            <div class="row3">
+               <div><a href="#">Bass Guitar Deep Beat Rhythm</a></div>
+               <div>Instrument elements</div>
+            </div>
+         </div>
+      </div>
+   </main>
+
+   <footer>
+      <p>Copyright &copy; 2023 THE MUZIKA All Rights Reserved.</p>
+   </footer>
+
+      <script src="js/api.js"></script>
+ </body>
